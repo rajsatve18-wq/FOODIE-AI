@@ -1,6 +1,6 @@
 import React,{useCallback,useEffect,useState} from 'react';
 import './admin.css';
-const API=`${window.location.protocol}//${window.location.hostname}:5000/api`;
+const API = import.meta.env.VITE_API_URL || `${window.location.protocol}//${window.location.hostname}:5000/api`;
 const STATUS=['Placed','Confirmed','Preparing','Out for Delivery','Delivered','Cancelled'];
 export default function AdminApp(){
  const [token,setToken]=useState(()=>sessionStorage.getItem('foodie_admin_token')||'');

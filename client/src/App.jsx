@@ -1,6 +1,6 @@
 import React,{useMemo,useState} from 'react';
 import AdminApp from './Admin.jsx';
-const API_BASE=`${window.location.protocol}//${window.location.hostname}:5000/api`;
+const API_BASE = import.meta.env.VITE_API_URL || "http://localhost:5000/api";
 const dishes=[
 {id:1,name:'Paneer Tikka Bowl',restaurant:'Spice Route',cuisine:'Indian',price:189,diet:'Vegetarian',spice:'Medium',emoji:'🥘',popular:1},
 {id:2,name:'Classic Veg Burger',restaurant:'Burger Barn',cuisine:'American',price:149,diet:'Vegetarian',spice:'Mild',emoji:'🍔',popular:1},
